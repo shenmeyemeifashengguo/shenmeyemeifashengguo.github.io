@@ -51,7 +51,7 @@ If you are interested in my work or potential collaborations, please feel free t
 - 2024.07, CCAC2024 Task5: Chinese Sarcasm Detection, _Chinese Information Processing Society of China_, **The 2nd Place** in 30+ Teams. [[task](https://github.com/pjzj220113/chinese-sarcasm-calculation/tree/main)]
 
 ## Other Awards
-- Doctoral Student Special Program of the Youth Scientific and Technological Talent Cultivation Project. & hina Association for Science and Technology (CAST). *2026*.
-- National Scholarship. & The Ministry of Education of the People’s Republic of China. *2026*.
-- Weichai Power Scholarship. Weichai Power Co., Ltd. & Dalian University of Technology. *2025*.
-- Langchao Scholarship. Langchao Technologies Co., Ltd. & Dalian University of Technology. *2024*.
+- Doctoral Student Special Program of the Youth Scientific and Technological Talent Cultivation Project. China Association for Science and Technology (CAST). *2026*.
+- National Scholarship. The Ministry of Education of the People’s Republic of China. *2026*.
+- Weichai Power Scholarship. Weichai Power Co., Ltd. Dalian University of Technology. *2025*.
+- Langchao Scholarship. Langchao Technologies Co., Ltd. Dalian University of Technology. *2024*.
